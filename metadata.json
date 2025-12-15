@@ -1,0 +1,7 @@
+{
+  "name": "Personal Voice Assistant",
+  "description": "A conversational voice assistant powered by the Gemini Live API. Speak to the assistant in real-time and receive spoken responses, with a live transcription of the conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
